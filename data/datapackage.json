@@ -1,0 +1,111 @@
+{
+  "name": "manzaneras-survey-aggregates",
+  "title": "Manzaneras and territorial leaders survey: aggregated results (preliminary)",
+  "description": "Aggregated, preliminary results of a semi-structured survey of 225 neighborhood leaders (manzaneras / referentas territoriales) in Buenos Aires province, Argentina, about the barriers women face in accessing justice after gender-based violence. Only aggregated tables are published. No individual responses.",
+  "version": "0.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    { "title": "Cooperativa Minga", "role": "author" }
+  ],
+  "keywords": ["gender-based violence", "access to justice", "cooperatives", "Argentina", "community data"],
+  "resources": [
+    {
+      "name": "tenure-in-role",
+      "path": "tenure_in_role.csv",
+      "format": "csv",
+      "description": "Years the respondent has served as manzanera / neighborhood leader.",
+      "schema": {
+        "fields": [
+          { "name": "category_en", "type": "string" },
+          { "name": "category_es", "type": "string" },
+          { "name": "percentage", "type": "number" }
+        ]
+      }
+    },
+    {
+      "name": "accompaniment-frequency",
+      "path": "accompaniment_frequency.csv",
+      "format": "csv",
+      "description": "How often the respondent has accompanied or assisted a person in a situation of violence.",
+      "schema": {
+        "fields": [
+          { "name": "category_en", "type": "string" },
+          { "name": "category_es", "type": "string" },
+          { "name": "percentage", "type": "number" }
+        ]
+      }
+    },
+    {
+      "name": "police-accompaniment-frequency",
+      "path": "police_accompaniment_frequency.csv",
+      "format": "csv",
+      "description": "How often the respondent has accompanied a person in a situation of violence to file a complaint at a police station.",
+      "schema": {
+        "fields": [
+          { "name": "category_en", "type": "string" },
+          { "name": "category_es", "type": "string" },
+          { "name": "percentage", "type": "number" }
+        ]
+      }
+    },
+    {
+      "name": "first-contact-route",
+      "path": "first_contact_route.csv",
+      "format": "csv",
+      "description": "Who the respondent calls or where they go first when facing a situation of violence (base: 180 responses).",
+      "schema": {
+        "fields": [
+          { "name": "route_en", "type": "string" },
+          { "name": "route_es", "type": "string" },
+          { "name": "percentage", "type": "number" }
+        ]
+      }
+    },
+    {
+      "name": "alternatives-to-police",
+      "path": "alternatives_to_police.csv",
+      "format": "csv",
+      "description": "Non-police alternatives people turn to for advice or support (base: 204 responses; multiple answers allowed, so percentages do not sum to 100).",
+      "schema": {
+        "fields": [
+          { "name": "alternative_en", "type": "string" },
+          { "name": "alternative_es", "type": "string" },
+          { "name": "responses_n", "type": "integer" },
+          { "name": "percentage", "type": "number" }
+        ]
+      }
+    },
+    {
+      "name": "socioeconomic-conditions",
+      "path": "socioeconomic_conditions.csv",
+      "format": "csv",
+      "description": "Socioeconomic and family conditions of persons in situations of violence, as observed by the respondents (base: 167 responses; multiple answers allowed).",
+      "schema": {
+        "fields": [
+          { "name": "condition_en", "type": "string" },
+          { "name": "condition_es", "type": "string" },
+          { "name": "responses_n", "type": "integer" },
+          { "name": "percentage", "type": "number" }
+        ]
+      }
+    },
+    {
+      "name": "barriers-themes",
+      "path": "barriers_themes.csv",
+      "format": "csv",
+      "description": "Main barriers to accessing help, as thematic categories (no counts, no verbatim quotes).",
+      "schema": {
+        "fields": [
+          { "name": "theme_en", "type": "string" },
+          { "name": "theme_es", "type": "string" }
+        ]
+      }
+    }
+  ]
+}
